@@ -1,0 +1,37 @@
+# What a run writes. Every run writes it anew, so it does not belong in the
+# repository. The names are the default folders of the script and of its
+# stages, and the folders that the commands of README.md use.
+pipeline_outputs/
+outputs/
+out/
+runs/
+stage_scripts/
+rebuilt/
+check_synthetic/
+
+# Input data. Of data/, only the note and the two gauging files of the worked
+# example are committed (data/DATA.md gives their source and terms). The
+# series of any other station stay out unless a line is added here.
+data/*
+!data/DATA.md
+!data/Caudal_Maximo_Medio_Diario_Navaluenga.xml
+!data/Caudal_Maximo_Instantaneo_Navaluenga.xml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Credentials never belong in a commit. The script needs none.
+.env
+.env.*
+
+# Lock files of an open workbook; files of the operating system and of editors
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
