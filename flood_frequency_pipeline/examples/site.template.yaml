@@ -1,0 +1,82 @@
+# =============================================================================
+# Site configuration: template for a new station.
+#
+# Copy this file under a name of your own (my_station.yaml), replace the values,
+# put the two series of the station in data/ and give this command in the folder
+# that holds the script:
+#
+#   python flood_frequency_pipeline.py --config my_station.yaml
+#
+# Only 'station' and 'inputs' are required by stage 1, and the three names of
+# the 'pipeline' block by this script. Every other block may be left out: the
+# value written here is then the one that the script uses, unless a comment says
+# otherwise. examples/navaluenga.yaml is a complete worked example; README.md
+# and data/DATA.md describe the keys and the two input formats.
+# =============================================================================
+
+station:
+  code: "0000"                 # station code, as text. Required for SpreadsheetML input,
+                               # where it selects the rows of the station
+  name: "Station name"         # the four names below are optional; they go into the log
+  river: "River"
+  basin: "Basin"
+  agency: "Agency"
+
+inputs:
+  format: csv                  # "csv": two columns, year and value. Without this line, or
+                               # with "cedex_spreadsheetml": the SpreadsheetML 2003 export
+                               # of the Spanish gauging yearbook
+  qd_file: "my_station_qd.csv" # annual maximum of the daily-mean discharge (Q_d), m3/s
+  qi_file: "my_station_qi.csv" # annual maximum of the instantaneous discharge (Q_i), m3/s
+
+# The bound assumed for gauged years that have no record: they are taken to lie
+# between zero and Q_pc. This is an assumption of the analyst, not a measurement
+# (README.md, "What the results are, and are not").
+qpc:
+  basis: all_observed_qi       # "all_observed_qi": every observed instantaneous peak;
+                               # "calibration_qi": only those of the calibration
+  percentile: 80.0             # Q_pc is this percentile of them (above 0, below 100)
+
+# A change of regime, such as the filling of a reservoir. With 'regulated: true'
+# the years of the transition are labelled in the tables, and the two years
+# below are required. The calibration is one regression in either case.
+regulation:
+  regulated: false
+  # transition_start: 1960
+  # transition_end_exclusive: 1965
+
+# Floods before the gauged record, and the years in which a flood above a
+# threshold would have been recorded. The block is left out here, as for a
+# station without them. Each event is a min-max envelope in m3/s, not a
+# confidence interval. Every event must lie inside the perception window, and
+# the window must not overlap gauged years that have a record.
+#
+# palaeoflood:
+#   uncertainty_basis: "what the envelope rests on"    # free text, kept in the fit summary
+#   provenance: "the evidence and how it was dated"     # free text, kept in the fit summary
+#   events:
+#     - year: 1950
+#       central: 900.0
+#       lower: 600.0
+#       upper: 1200.0
+#   perception_window:
+#     start: 1950
+#     end_inclusive: 1959
+#     threshold: null          # null: the smallest 'lower' of the events
+#     threshold_basis: "what the threshold rests on"
+
+output:
+  prefix: my_station           # first word of the names of the stage-1 files: one word,
+                               # without spaces. Without this block it is figure3
+
+# Read by flood_frequency_pipeline.py only; stage 1 does not read this block.
+# The three names are required, here or on the command line (--station-label,
+# --station-longname, --file-tag), which takes precedence.
+pipeline:
+  station_label: "My station (0000)"                  # short name: banner and workbook titles of stage 3
+  station_longname: "My station (0000), river Name"   # long name: report and workbooks of stages 2 and 3
+  file_tag: my_station                                # in the names of the stage-3 files: one word
+  # outdir: pipeline_outputs                          # folder of the run
+  # reconstruct_options: ["--journal", "science"]    # options of a stage, as a list
+  # screen_options: ["--summary"]
+  # fit_options: ["--figure-bbox", "full", "--mosaics"]

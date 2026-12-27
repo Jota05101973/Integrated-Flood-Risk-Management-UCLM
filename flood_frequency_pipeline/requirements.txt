@@ -1,0 +1,57 @@
+# flood_frequency_pipeline.py 1.1.1: the packages that the script imports.
+#
+#     pip install -r requirements.txt
+#
+# Python 3.11 or later. Each bound is the lowest version with which the script
+# has been run; the sets tested are listed at the end of this file.
+
+numpy>=1.26.4
+scipy>=1.11.4
+pandas>=2.2.3
+matplotlib>=3.8.4
+openpyxl>=3.1.2     # the .xlsx tables that pass from stage to stage
+lxml>=6.0.2         # stage 1: reads the SpreadsheetML files
+PyYAML>=6.0.3       # the site configuration
+pillow>=10.4.0      # stage 3 imports it for its mosaics; Matplotlib needs it in any case
+
+# Optional, and not installed by the command above
+# ------------------------------------------------
+# pypdf, 4.3.1 or later: only for the PDF files of the two-panel mosaics of
+#   stage 3 (--fit-opts --figure-bbox full --mosaics). Without it those two
+#   PDF files are skipped with a warning; the PNG and SVG mosaics are written.
+#
+#       pip install "pypdf>=4.3.1"
+#
+# pdftops: a program of the poppler tools, not a Python package, so pip cannot
+#   install it. Only for the EPS figure of stage 1 (--reconstruct-opts --eps).
+#   Without it the EPS file is skipped with a warning.
+#
+# Sets tested
+# -----------
+# The worked example (Navaluenga) was run from start to end with each of these
+# sets, on Linux x86-64. The first is this file's lower bounds; the last two
+# are what "pip install -r requirements.txt" installed on 27 December 2026.
+#
+#   Python   numpy   scipy   pandas  matplotlib  openpyxl  lxml   PyYAML  pillow        tables
+#   3.11.18  1.26.4  1.11.4  2.2.3   3.8.4       3.1.2     6.0.2  6.0.3   10.4.0        (b)
+#   3.11.18  1.26.4  1.11.4  2.2.3   3.8.4       3.1.2     6.2.1  6.0.5   10.4.0        (b)
+#   3.13.18  2.4.4   1.17.1  3.0.2   3.10.8      3.1.5     6.0.2  6.0.5   12.1.1        (a)
+#   3.13.18  2.4.4   1.17.1  3.0.2   3.10.8      3.1.5     6.2.1  6.0.5   13.0.0        (a)
+#   3.13.18  2.5.3   1.18.1  3.0.5   3.11.2      3.1.5     6.1.3  6.0.3   13.0.0.post1  (a)
+#   3.14.6   2.5.5   1.18.1  3.1.2   3.11.2      3.1.5     6.2.1  6.0.5   13.0.0        (a)
+#   3.13.18  2.5.5   1.18.1  3.1.2   3.11.2      3.1.5     6.2.1  6.0.5   13.0.0        (a)
+#   3.12.3   2.5.5   1.18.1  3.1.2   3.11.2      3.1.5     6.2.1  6.0.5   13.0.0        (a)
+#
+#   (a) the six CSV tables of the run are byte-identical in these six sets;
+#       README.md gives their checksums.
+#   (b) five of the six tables differ from those of (a) in the last digits of
+#       some values: the largest relative difference is 4e-14.
+#
+# The mosaics were written with pypdf 4.3.1, 5.9.0, 6.21.4 and 7.4.2.
+#
+# The figures depend on the release of Matplotlib and on the fonts installed.
+# The third and fourth sets hold the reference versions that the headers of
+# stages 2 and 3 name (numpy 2.4.4, scipy 1.17.1, pandas 3.0.2, matplotlib
+# 3.10.8, openpyxl 3.1.5). To install them:
+#
+#       pip install -r requirements.txt numpy==2.4.4 scipy==1.17.1 pandas==3.0.2 matplotlib==3.10.8 openpyxl==3.1.5

@@ -1,0 +1,336 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+xmlns:html="http://www.w3.org/TR/REC-html40"
+xmlns:u1="urn:schemas-microsoft-com:office:excel">
+ <Styles>
+ <Style ss:ID="Default" ss:Name="Normal">
+ <Alignment ss:Vertical="Bottom"/>
+ <Borders/>
+ <Font/>
+ <Interior/>
+ <NumberFormat/>
+ <Protection/>
+ </Style>
+ <Style ss:ID="BoldColumn">
+ <Font x:Family="Swiss" ss:Bold="1"/>
+ </Style>
+ <Style ss:ID="StringLiteral">
+ <NumberFormat ss:Format="@"/>
+ </Style>
+ <Style ss:ID="Decimal">
+ <NumberFormat ss:Format="0.0000"/>
+ </Style>
+ <Style ss:ID="Integer">
+ <NumberFormat ss:Format="0"/>
+ </Style>
+ <Style ss:ID="DateLiteral">
+ <NumberFormat ss:Format="mm/dd/yyyy;@"/>
+ </Style>
+ <Style ss:ID="Negrita"><Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/><Font x:Family="Swiss" ss:Size="14" ss:Bold="1"/></Style>
+</Styles>
+<Worksheet ss:Name="Hoja 1">
+<Table>
+<Row ss:Height="18">
+<Cell ss:MergeAcross="9" ss:StyleID="Negrita"><Data ss:Type="String">Datos de caudal máximo medio diario del año en m3/s para estaciones de aforo en ríos</Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="BoldColumn"><Data ss:Type="String"><![CDATA[Estación]]></Data></Cell>
+<Cell ss:StyleID="BoldColumn"><Data ss:Type="String"><![CDATA[Año]]></Data></Cell>
+<Cell ss:StyleID="BoldColumn"><Data ss:Type="String"><![CDATA[Fecha]]></Data></Cell>
+<Cell ss:StyleID="BoldColumn"><Data ss:Type="String"><![CDATA[Caudal m3/s]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1973-1974]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[- -]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[-]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1974-1975]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[24/04/1975]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[99,00]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1975-1976]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[18/04/1976]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[38,00]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1976-1977]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[31/12/1976]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[139,44]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1977-1978]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[27/02/1978]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[170,67]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1978-1979]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[11/02/1979]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[182,39]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1979-1980]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[15/10/1979]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[63,32]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1980-1981]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[09/05/1981]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[24,75]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1981-1982]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[- -]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[-]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1982-1983]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[- -]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[-]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1983-1984]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[19/11/1983]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[29,50]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1984-1985]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[23/01/1985]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[26,75]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1985-1986]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[- -]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[-]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1986-1987]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[- -]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[-]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1987-1988]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[04/12/1987]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[240,00]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1988-1989]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[08/11/1988]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[51,30]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1989-1990]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[16/12/1989]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[552,37]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1990-1991]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[- -]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[-]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1991-1992]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[04/04/1992]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[22,68]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1992-1993]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[27/05/1993]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[25,49]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1993-1994]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[03/11/1993]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[344,88]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1994-1995]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[09/11/1994]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[16,33]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1995-1996]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[08/01/1996]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[161,13]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1996-1997]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[22/12/1996]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[398,80]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1997-1998]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[18/12/1997]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[190,76]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1998-1999]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[12/03/1999]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[15,47]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[1999-2000]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[16/04/2000]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[48,64]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2000-2001]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[11/01/2001]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[201,88]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2001-2002]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[13/03/2002]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[54,83]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2002-2003]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[18/12/2002]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[269,66]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2003-2004]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[23/11/2003]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[79,84]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2004-2005]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[20/10/2004]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[51,61]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2005-2006]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[31/10/2005]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[107,45]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2006-2007]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[25/11/2006]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[125,70]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2007-2008]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[10/04/2008]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[107,14]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2008-2009]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[10/02/2009]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[15,07]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2009-2010]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[27/02/2010]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[64,86]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2010-2011]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[07/01/2011]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[141,36]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2011-2012]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[20/11/2011]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[90,51]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2012-2013]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[07/03/2013]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[118,69]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2013-2014]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[02/04/2014]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[116,83]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2014-2015]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[28/11/2014]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[67,24]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2015-2016]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[09/05/2016]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[113,84]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2016-2017]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[13/02/2017]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[178,20]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2017-2018]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[10/03/2018]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[213,53]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2018-2019]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[19/11/2018]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[10,78]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2019-2020]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[20/12/2019]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[164,15]]></Data></Cell>
+</Row>
+<Row>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[3231]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[2020-2021]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[21/10/2020]]></Data></Cell>
+<Cell ss:StyleID="StringLiteral"><Data ss:Type="String"><![CDATA[97,59]]></Data></Cell>
+</Row>
+</Table>
+ </Worksheet>
+</Workbook>

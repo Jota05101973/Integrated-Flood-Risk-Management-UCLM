@@ -1,0 +1,32 @@
+# How to cite flood_frequency_pipeline.py (Citation File Format 1.2.0).
+# GitHub reads this file and shows the citation under "Cite this repository".
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "flood_frequency_pipeline.py: from the gauging record to the flood-frequency curve"
+abstract: >-
+  Runs, one after another, the three stages of a peak-flow analysis of a gauging
+  station, held in one file: reconstruction of the annual instantaneous peaks from
+  the daily-mean peaks (reconstruct_peaks.py), screening of the series for trend,
+  shift and serial dependence (statistical_screening_prior_to_ffa.py), and a
+  flood-frequency curve fitted by the Expected Moments Algorithm, with design
+  discharges and confidence intervals (ema_ffa.py).
+authors:
+  - given-names: "Jose Maria"
+    family-names: "Bodoque"
+    orcid: "https://orcid.org/0000-0002-7865-5141"
+    affiliation: "Department of Mining and Geological Engineering, University of Castilla-La Mancha (UCLM), Spain"
+version: "1.1.1"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/Jota05101973/Integrated-Flood-Risk-Management-UCLM"
+keywords:
+  - hydrology
+  - flood-frequency analysis
+  - Expected Moments Algorithm
+  - Bulletin 17C
+  - peak-discharge reconstruction
+  - palaeoflood
+  - Mann-Kendall test
+  - Pettitt test
+# doi: add the DOI here once the release has been archived.

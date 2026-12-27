@@ -1,0 +1,58 @@
+# Site configuration — Navaluenga (CEDEX gauging station N.3231), río Alberche,
+# Tagus (Tajo) basin, Spain: the worked example of flood_frequency_pipeline.py.
+# With the two input files named below in data/ (data/DATA.md gives their source
+# and how to check them), this command, given in the folder that holds the
+# script, runs the three stages and gives the results listed in README.md:
+#
+#   python flood_frequency_pipeline.py --config examples/navaluenga.yaml
+
+station:
+  code: "3231"                 # CEDEX station code (string); selects the rows of the export
+  name: "Navaluenga"
+  river: "Alberche"
+  basin: "Tagus (Tajo)"
+  agency: "CEDEX"
+
+inputs:
+  format: cedex_spreadsheetml  # "cedex_spreadsheetml" (default) or "csv" (two columns: year, value)
+  qd_file: "Caudal_Maximo_Medio_Diario_Navaluenga.xml"   # annual maximum daily-mean peak (Q_d)
+  qi_file: "Caudal_Maximo_Instantaneo_Navaluenga.xml"    # annual maximum instantaneous peak (Q_i)
+
+qpc:
+  basis: all_observed_qi       # "all_observed_qi" or "calibration_qi"
+  percentile: 80.0             # percentile defining Q_pc for gauged years with no record
+
+regulation:
+  regulated: false             # Navaluenga is unregulated over the gauged span
+  transition_start: 1940       # read only when regulated is true (ignored here)
+  transition_end_exclusive: 1965
+
+palaeoflood:
+  # Free-text provenance/uncertainty notes carried into the fit-summary table.
+  uncertainty_basis: "min-max envelope of plausible peak discharge from the 2D hydraulic run; not a confidence interval / no statistical level"
+  provenance: "dendrogeomorphic (botanical) palaeostage evidence + 2D hydraulic modelling"
+  # Zero or more pre-gauge events. Each is a min-max envelope (NOT a confidence interval).
+  events:
+    - year: 1970
+      central: 1689.60
+      lower: 1090.0
+      upper: 2289.60
+  # A single pre-gauge perception window (omit the whole 'palaeoflood' block, or give an
+  # empty 'events' list, for a station with no palaeoflood).
+  perception_window:
+    start: 1970
+    end_inclusive: 1973        # HY 1973-74 is gauged but has no record: folded into the window
+    threshold: null            # null -> the minimum event lower bound (here 1090.0 m^3/s)
+    threshold_basis: "lower bound of the palaeoflood min-max envelope (2D hydraulic run)"
+
+output:
+  prefix: figure3              # output basenames: <prefix>_mosaic, <prefix>_joint_table, ...
+
+# Read by flood_frequency_pipeline.py only; stage 1 does not read this block. The
+# station names that stages 2 and 3 write into their outputs, and the tag in the
+# names of the stage-3 files. Each may be given on the command line instead
+# (--station-label, --station-longname, --file-tag), which then takes precedence.
+pipeline:
+  station_label: "Navaluenga (CEDEX 3231)"
+  station_longname: "Navaluenga (CEDEX 3231), río Alberche"
+  file_tag: navaluenga

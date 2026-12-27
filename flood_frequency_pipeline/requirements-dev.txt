@@ -1,0 +1,9 @@
+# For the tests of flood_frequency_pipeline.py:
+#
+#     pip install -r requirements-dev.txt
+#     pytest -q test_flood_frequency_pipeline.py
+#
+# The tests were run with pytest 9.1.1 and 9.2.0.
+
+-r requirements.txt
+pytest>=9.1.1
